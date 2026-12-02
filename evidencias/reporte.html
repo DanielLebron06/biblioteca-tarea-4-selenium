@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Resultados Selenium · Biblioteca</title>
+<style>
+  * { box-sizing: border-box }
+  body { margin: 0; padding: 2rem clamp(1rem, 4vw, 3rem); background: #f3f6fb;
+      color: #17263c; font: 16px/1.55 system-ui, sans-serif }
+  main { max-width: 1120px; margin: auto }
+  h1 { margin: 0; font-size: clamp(1.65rem, 4vw, 2.4rem) }
+  .resumen { display: flex; flex-wrap: wrap; gap: .7rem; padding: 0; list-style: none }
+  .resumen li { background: white; border: 1px solid #c5d4e7; border-radius: .5rem;
+      padding: .6rem 1rem }
+  .panel { overflow: auto; background: white; border: 1px solid #c5d4e7; border-radius: .55rem }
+  table { width: 100%; min-width: 700px; border-collapse: collapse; text-align: left }
+  th, td { padding: .75rem; border-bottom: 1px solid #d7e0ed; vertical-align: top }
+  thead { background: #e9eff8 }
+  tr:last-child > * { border-bottom: 0 }
+  .exito { color: #1c5339; font-weight: 650 }
+  .fallo { color: #9e2428; font-weight: 650 }
+  a { color: #174da5 }
+  pre { max-width: 32rem; white-space: pre-wrap; overflow-wrap: anywhere }
+</style>
+</head>
+<body>
+<main>
+  <h1>Resultados de Selenium</h1>
+  <p>Catálogo de biblioteca · 2026-12-02 18:58:28 -0400 · chrome 158.0.8127.90</p>
+  <ul class="resumen" aria-label="Resumen de la ejecución">
+    <li><strong>15</strong> escenarios</li>
+    <li class="exito"><strong>15</strong> aprobados</li>
+    <li class="fallo"><strong>0</strong> fallidos</li>
+    <li><strong>24</strong> capturas</li>
+  </ul>
+  <div class="panel" role="region" aria-label="Detalle por escenario" tabindex="0">
+    <table>
+      <thead><tr><th scope="col">Caso</th><th scope="col">Tipo</th><th scope="col">Verificación</th>
+        <th scope="col">Resultado</th><th scope="col">Duración</th><th scope="col">Evidencia</th></tr></thead>
+      <tbody>
+      <tr>
+        <th scope="row">HU01-01</th>
+        <td>Camino feliz</td>
+        <td>Credenciales correctas y acceso persistente al catálogo.</td>
+        <td class="exito">Aprobado</td>
+        <td>1.99 s</td>
+        <td><a href="capturas/HU01-01-resultado.png">Captura 1</a></td>
+      </tr>
+      <tr>
+        <th scope="row">HU01-02</th>
+        <td>Negativa</td>
+        <td>Clave errónea y catálogo restringido sin sesión.</td>
+        <td class="exito">Aprobado</td>
+        <td>1.43 s</td>
+        <td><a href="capturas/HU01-02-rechazo.png">Captura 1</a> · <a href="capturas/HU01-02-resultado.png">Captura 2</a></td>
+      </tr>
+      <tr>
+        <th scope="row">HU01-03</th>
+        <td>Límites</td>
+        <td>Una clave de 7 caracteres se rechaza y la clave válida de 8 ingresa.</td>
+        <td class="exito">Aprobado</td>
+        <td>1.68 s</td>
+        <td><a href="capturas/HU01-03-7-caracteres.png">Captura 1</a> · <a href="capturas/HU01-03-resultado.png">Captura 2</a></td>
+      </tr>
+      <tr>
+        <th scope="row">HU02-01</th>
+        <td>Camino feliz</td>
+        <td>Guardar título y autor y ver el nuevo libro al recargar.</td>
+        <td class="exito">Aprobado</td>
+        <td>1.52 s</td>
+        <td><a href="capturas/HU02-01-resultado.png">Captura 1</a></td>
+      </tr>
+      <tr>
+        <th scope="row">HU02-02</th>
+        <td>Negativa</td>
+        <td>Rechazar título vacío y conservar vacío el catálogo.</td>
+        <td class="exito">Aprobado</td>
+        <td>1.43 s</td>
+        <td><a href="capturas/HU02-02-titulo-vacio.png">Captura 1</a> · <a href="capturas/HU02-02-resultado.png">Captura 2</a></td>
+      </tr>
+      <tr>
+        <th scope="row">HU02-03</th>
+        <td>Límites</td>
+        <td>Rechazar un título de 81 y guardar uno de 80 con un autor de 1.</td>
+        <td class="exito">Aprobado</td>
+        <td>2.10 s</td>
+        <td><a href="capturas/HU02-03-81-caracteres.png">Captura 1</a> · <a href="capturas/HU02-03-resultado.png">Captura 2</a></td>
+      </tr>
+      <tr>
+        <th scope="row">HU03-01</th>
+        <td>Camino feliz</td>
+        <td>La búsqueda parcial por autor ignora mayúsculas y filtra filas.</td>
+        <td class="exito">Aprobado</td>
+        <td>1.23 s</td>
+        <td><a href="capturas/HU03-01-resultado.png">Captura 1</a></td>
+      </tr>
+      <tr>
+        <th scope="row">HU03-02</th>
+        <td>Negativa</td>
+        <td>Mostrar el estado sin coincidencias y recuperar el listado.</td>
+        <td class="exito">Aprobado</td>
+        <td>1.40 s</td>
+        <td><a href="capturas/HU03-02-sin-resultados.png">Captura 1</a> · <a href="capturas/HU03-02-resultado.png">Captura 2</a></td>
+      </tr>
+      <tr>
+        <th scope="row">HU03-03</th>
+        <td>Límites</td>
+        <td>Rechazar 81 caracteres y encontrar el título exacto de 80.</td>
+        <td class="exito">Aprobado</td>
+        <td>1.80 s</td>
+        <td><a href="capturas/HU03-03-81-caracteres.png">Captura 1</a> · <a href="capturas/HU03-03-resultado.png">Captura 2</a></td>
+      </tr>
+      <tr>
+        <th scope="row">HU04-01</th>
+        <td>Camino feliz</td>
+        <td>Cambiar el título del libro y mantener su ID y autor.</td>
+        <td class="exito">Aprobado</td>
+        <td>1.54 s</td>
+        <td><a href="capturas/HU04-01-resultado.png">Captura 1</a></td>
+      </tr>
+      <tr>
+        <th scope="row">HU04-02</th>
+        <td>Negativa</td>
+        <td>Rechazar autor de solo espacios y conservar el libro original.</td>
+        <td class="exito">Aprobado</td>
+        <td>1.70 s</td>
+        <td><a href="capturas/HU04-02-autor-vacio.png">Captura 1</a> · <a href="capturas/HU04-02-resultado.png">Captura 2</a></td>
+      </tr>
+      <tr>
+        <th scope="row">HU04-03</th>
+        <td>Límites</td>
+        <td>Rechazar un autor de 81 y guardar uno de 80 con un título de 1.</td>
+        <td class="exito">Aprobado</td>
+        <td>2.26 s</td>
+        <td><a href="capturas/HU04-03-81-caracteres.png">Captura 1</a> · <a href="capturas/HU04-03-resultado.png">Captura 2</a></td>
+      </tr>
+      <tr>
+        <th scope="row">HU05-01</th>
+        <td>Camino feliz</td>
+        <td>Confirmar la eliminación de un libro y conservar el otro.</td>
+        <td class="exito">Aprobado</td>
+        <td>1.81 s</td>
+        <td><a href="capturas/HU05-01-resultado.png">Captura 1</a></td>
+      </tr>
+      <tr>
+        <th scope="row">HU05-02</th>
+        <td>Negativa</td>
+        <td>Cancelar en la confirmación y comprobar que el registro sigue.</td>
+        <td class="exito">Aprobado</td>
+        <td>1.28 s</td>
+        <td><a href="capturas/HU05-02-confirmacion.png">Captura 1</a> · <a href="capturas/HU05-02-resultado.png">Captura 2</a></td>
+      </tr>
+      <tr>
+        <th scope="row">HU05-03</th>
+        <td>Límites</td>
+        <td>Eliminar el último libro y comprobar que el catálogo queda vacío.</td>
+        <td class="exito">Aprobado</td>
+        <td>1.25 s</td>
+        <td><a href="capturas/HU05-03-resultado.png">Captura 1</a></td>
+      </tr>
+      </tbody>
+    </table>
+  </div>
+</main>
+</body>
+</html>
